@@ -1,0 +1,6 @@
+.env
+*.log
+help.txt
+.claude
+.env.example
+.venv
